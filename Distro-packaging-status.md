@@ -7,13 +7,13 @@ Please update!
 | Distro     | Status                 | Contacts                     | Details | Info |
 |------------|------------------------|------------------------------|---------|------|
 | CentOS     | 🚫 (blocked)            |                             | Blocked on RHEL packaging | |
-| ClearLinux | :sunglasses: (complete)| [bryteise]                   | | [GitHub](https://github.com/clearlinux-pkgs?utf8=%E2%9C%93&q=kata&type=&language=) |
+| ClearLinux | :heavy_check_mark: (complete)| [bryteise]                   | | [GitHub](https://github.com/clearlinux-pkgs?utf8=%E2%9C%93&q=kata&type=&language=) |
 | Debian     | :question:              | ?                           | [Need Debian packager and Debian Developer sponsor](#debian-packaging) | |
 | EulerOS    | 🚫 (blocked)            | [liangchenye]? | Blocked on CentOS packaging | |
 | Fedora     | 🚧 (in progress)        | [jcvenegas], [lsm5], [c3d]  | | [RedHat bugzilla](https://bugzilla.redhat.com/show_bug.cgi?id=1590425) <br> [Fedora status](https://fedoraproject.org/PackageReviewStatus/NEW.html) <br> [Fedora copr](https://copr.fedorainfracloud.org/coprs/jcvenegas/kata/) |
 | RHEL       | 🚫 (blocked)            |  [fatherlinux], [mrguitar]  | Waiting outcome of Fedora packaging | |
-| openSUSE   | :sunglasses: (complete) | [marcov], [flavio]          | Experimental packages available in Tumbleweed | [openSUSE package](https://software.opensuse.org/package/katacontainers) |
-| Ubuntu     | :sunglasses: (complete) | [devimc]                    | Snap packaging | [snapcraft package](https://snapcraft.io/kata-containers) |
+| openSUSE   | :heavy_check_mark: (complete) | [marcov], [flavio]          | Experimental packages available in Tumbleweed | [openSUSE package](https://software.opensuse.org/package/katacontainers) |
+| Ubuntu     | :heavy_check_mark: (complete) | [devimc]                    | Snap packaging | [snapcraft package](https://snapcraft.io/kata-containers) |
 
 ### Debian packaging
 
