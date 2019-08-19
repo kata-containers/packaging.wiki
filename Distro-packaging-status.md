@@ -4,16 +4,16 @@ Please update!
 
 # Status
 
-| Distro | Status | Contacts | Details | URLs |
-|-|-|-|-|-|
-| CentOS | 🚫 (blocked) |  | Blocked on RHEL packaging | |
-| ClearLinux | :sunglasses: (complete) | [bryteise] | | https://github.com/clearlinux-pkgs?utf8=%E2%9C%93&q=kata&type=&language= |
-| Debian | :question: | ? | Need Debian packager and Debian Developer sponsor | |
-| EulerOS | 🚫 (blocked) | [liangchenye]? | Blocked on CentOS packaging | |
-| Fedora | 🚧 (in progress) | [jcvenegas], [lsm5], [c3d] | | https://bugzilla.redhat.com/show_bug.cgi?id=1590425 https://fedoraproject.org/PackageReviewStatus/NEW.html https://copr.fedorainfracloud.org/coprs/jcvenegas/kata/ |
-| RHEL | 🚫 (blocked) |  [fatherlinux], [mrguitar] | Waiting outcome of Fedora packaging | |
-| SuSE | 🚧 (in progress) | [marcov], [mssola], [flavio] | Currently evolving the existing OBS packaging (refining and simplifying to make to make it more suitable for SuSE and other distros) | |
-| Ubuntu | :sunglasses: (complete) | [devimc] | Snap packaging | https://snapcraft.io/kata-containers |
+| Distro     | Status                 | Contacts                     | Details | URLs |
+|------------|------------------------|------------------------------|---------|------|
+| CentOS     | 🚫 (blocked)            |                             | Blocked on RHEL packaging | |
+| ClearLinux | :sunglasses: (complete)| [bryteise]                   | | https://github.com/clearlinux-pkgs?utf8=%E2%9C%93&q=kata&type=&language= |
+| Debian     | :question:              | ?                           | Need Debian packager and Debian Developer sponsor | |
+| EulerOS    | 🚫 (blocked)            | [liangchenye]? | Blocked on CentOS packaging | |
+| Fedora     | 🚧 (in progress)        | [jcvenegas], [lsm5], [c3d]  | | https://bugzilla.redhat.com/show_bug.cgi?id=1590425 https://fedoraproject.org/PackageReviewStatus/NEW.html https://copr.fedorainfracloud.org/coprs/jcvenegas/kata/ |
+| RHEL       | 🚫 (blocked)            |  [fatherlinux], [mrguitar]  | Waiting outcome of Fedora packaging | |
+| openSUSE   | :sunglasses: (complete) | [marcov], [flavio]          | Experimental packages available in openSUSE Tumbleweed | https://software.opensuse.org/package/katacontainers |
+| Ubuntu     | :sunglasses: (complete) | [devimc]                    | Snap packaging | https://snapcraft.io/kata-containers |
 
 ## Debian packaging
 
