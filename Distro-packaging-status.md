@@ -12,7 +12,7 @@ Please update!
 | EulerOS    | 🚫 (blocked)            | [liangchenye]? | Blocked on CentOS packaging | |
 | Fedora     | 🚧 (in progress)        | [jcvenegas], [lsm5], [c3d]  | | [RedHat bugzilla](https://bugzilla.redhat.com/show_bug.cgi?id=1590425) <br> [Fedora status](https://fedoraproject.org/PackageReviewStatus/NEW.html) <br> [Fedora copr](https://copr.fedorainfracloud.org/coprs/jcvenegas/kata/) |
 | RHEL       | 🚫 (blocked)            |  [fatherlinux], [mrguitar]  | Waiting outcome of Fedora packaging | |
-| openSUSE   | :heavy_check_mark: (complete) | [marcov], [flavio]          | Experimental packages available in Tumbleweed | [openSUSE package](https://software.opensuse.org/package/katacontainers) |
+| openSUSE   | :heavy_check_mark: (complete) | [rhafer], [flavio]          | Experimental packages available in Tumbleweed | [openSUSE package](https://software.opensuse.org/package/katacontainers) |
 | Ubuntu     | :heavy_check_mark: (complete) | [devimc]                    | Snap packaging | [snapcraft package](https://snapcraft.io/kata-containers) |
 
 ### Debian packaging
@@ -32,5 +32,6 @@ However, to have Kata packages available in Debian's repositories will require m
 [liangchenye]: https://github.com/liangchenye
 [lsm5]: https://github.com/lsm5
 [marcov]: https://github.com/marcov
+[rhafer]: https://github.com/rhafer
 [mrguitar]: https://github.com/mrguitar
 [mssola]: https://github.com/mssola
