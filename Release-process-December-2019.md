@@ -31,6 +31,8 @@ OBS_BRANCH=<the-kata-branch-that-is-release>
 ```
 
 ## Trigger github action to create static tarball
+TODO:
 
-Update tag_repos.sh to push a tag to the kata-containers/kata-containers repo as well.
-This is the repo that contains the github action for the release and is triggered when a tag is pushed to this repo. This repo should be the last one to get tagged to make sure, tags for all other repos already exist.
+- Update tag_repos.sh to push a tag to the kata-containers/kata-containers repo as well.
+ This is the repo that contains the github action for the release and is triggered when a tag is pushed to this 
+ repo. This repo should be the last one to get tagged to make sure, tags for all other repos already exist.
