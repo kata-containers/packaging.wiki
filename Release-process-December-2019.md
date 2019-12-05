@@ -1,10 +1,33 @@
 # Release Process Dec 2019
 ## Bump all kata repos
-  - Go to http://jenkins.katacontainers.io/job/release/build
+  - Go to the [bump-job](http://jenkins.katacontainers.io/job/release/build)
   - BRANCH=<the-branch-you-want-to-bump>
   - NEW_VERSION=<the-new-kata-version>
+
 ## Merge all bump PRs
 For [each PR created by the Job](https://github.com/pulls?q=is%3Apr+author%3Akatabuilder+archived%3Afalse+is%3Aopen)
 - Trigger the CI (`/test`)
 - Check any falure
 - Merge changes (runtime goes at the end)
+
+## Tag all kata repos (TODO need a github action to do this after runtime PR is merged)
+```
+cd ${GOPATH}/src/github.com/kata-containers/packaging/release
+git checkout  <kata-branch-to-release>
+git pull
+./tag_repos.sh -p -b "$BRANCH" tag
+```
+
+# Create OBS packages
+- Go to the [azure job that create OBS packages](https://dev.azure.com/kata-containers/release-process/_release?_a=releases&view=mine&definitionId=1)
+- Click on "Create release" (blue button, at top right corner)
+```
+BRANCH=<the-kata-branch-that-is-release>
+BUILD_HEAD=false
+# Remove `alpha` and use the branch name that is released
+OBS_BRANCH=<the-kata-branch-that-is-release>
+```
+
+## Trigger github action to create static tarball
+
+TODO
