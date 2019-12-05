@@ -11,7 +11,8 @@ For [each PR created by the Job](https://github.com/pulls?q=is%3Apr+author%3Akat
 - Check any falure
 - Merge changes (runtime goes at the end)
 
-## Tag all kata repos (TODO need a github action to do this after runtime PR is merged)
+## Tag all kata repos
+(TODO need a github action to do this after runtime PR is merged)
 ```
 cd ${GOPATH}/src/github.com/kata-containers/packaging/release
 git checkout  <kata-branch-to-release>
@@ -19,7 +20,7 @@ git pull
 ./tag_repos.sh -p -b "$BRANCH" tag
 ```
 
-# Create OBS packages
+## Create OBS packages
 - Go to the [azure job that create OBS packages](https://dev.azure.com/kata-containers/release-process/_release?_a=releases&view=mine&definitionId=1)
 - Click on "Create release" (blue button, at top right corner)
 ```
