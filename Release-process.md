@@ -18,7 +18,7 @@ cd ${GOPATH}/src/github.com/kata-containers/packaging/release
 git checkout  <kata-branch-to-release>
 git pull
 ./tag_repos.sh -p -b "$BRANCH" tag
-
+```
 ### Check Github action to create static tarball
 
 GitHub actions are used to build static tarball, test, and then publish within container as well as release page, as well as push release onto Kata's GitHub release page(s). 
