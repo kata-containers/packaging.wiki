@@ -26,9 +26,9 @@ GitHub actions are used to build static tarball, test, and then publish within c
 ## Create OBS packages
 - Go to the [azure job that create OBS packages](https://dev.azure.com/kata-containers/release-process/_release?_a=releases&view=mine&definitionId=1)
 - Click on "Create release" (blue button, at top right corner)
+
 ```
 BRANCH=<the-kata-branch-that-is-release>
 BUILD_HEAD=false
-# Remove `alpha` and use the branch name that is released
 OBS_BRANCH=<the-kata-branch-that-is-release>
 ```
