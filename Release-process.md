@@ -32,4 +32,3 @@ BUILD_HEAD=false
 # Remove `alpha` and use the branch name that is released
 OBS_BRANCH=<the-kata-branch-that-is-release>
 ```
-
