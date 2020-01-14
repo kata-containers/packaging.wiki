@@ -21,7 +21,7 @@ git pull
 ```
 ### Check Github action to create static tarball
 
-GitHub actions are used to build static tarball, test, and then publish within container as well as release page, as well as push release onto Kata's GitHub release page(s). 
+GitHub actions are used to build static tarball, test, and then publish within container as well as release page, as well as push release onto Kata's GitHub release page(s).  [See actions status page](https://github.com/kata-containers/kata-containers/actions)
 
 ## Create OBS packages
 - Go to the [azure job that create OBS packages](https://dev.azure.com/kata-containers/release-process/_release?_a=releases&view=mine&definitionId=1)
