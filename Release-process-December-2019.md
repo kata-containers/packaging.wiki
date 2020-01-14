@@ -8,7 +8,7 @@
 ## Merge all bump PRs
 For [each PR created by the Job](https://github.com/pulls?q=is%3Apr+author%3Akatabuilder+archived%3Afalse+is%3Aopen)
 - Trigger the CI (`/test`)
-- Check any falure
+- Check any falure and fix it if neeeded
 - Merge changes (runtime goes at the end)
 
 ## Tag all kata repos
