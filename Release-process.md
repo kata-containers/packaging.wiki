@@ -1,4 +1,4 @@
-# Release Process Dec 2019
+
 ## Bump all kata repos
   - Go to the [bump-job](http://jenkins.katacontainers.io/job/release/build)
   - Set the values that the job will ask
