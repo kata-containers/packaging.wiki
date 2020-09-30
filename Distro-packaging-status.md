@@ -6,10 +6,10 @@ Please update!
 
 | Distro     | Status                 | Contacts                     | Details | Info |
 |------------|------------------------|------------------------------|---------|------|
-| CentOS     | :heavy_check_mark: (complete) |                             | http://mirror.centos.org/centos-8/8/virt/x86_64/kata-containers/Packages/k/ | |
+| CentOS     | :heavy_check_mark: (complete) |                             | [CentOS 8](http://mirror.centos.org/centos-8/8/virt/x86_64/kata-containers/Packages/k/) | |
 | ClearLinux | :heavy_check_mark: (complete)| [bryteise]                   | | [GitHub](https://github.com/clearlinux-pkgs?utf8=%E2%9C%93&q=kata&type=&language=) |
 | Debian     | :question:              | ?                           | [Need Debian packager and Debian Developer sponsor](#debian-packaging) | |
-| EulerOS    | :heavy_check_mark: (complete) | [liangchenye]? | https://mirrors.huaweicloud.com/euler/2.9/os/x86_64/updates/ | |
+| EulerOS    | :heavy_check_mark: (complete) | [liangchenye]? | [EulerOS 2.9](https://mirrors.huaweicloud.com/euler/2.9/os/x86_64/updates/) | |
 | Fedora     | :heavy_check_mark: (complete) | [jcvenegas], [lsm5], [c3d]  |[F31](http://www.mirrorservice.org/sites/download.fedora.redhat.com/pub/fedora/linux/updates/31/Everything/x86_64/Packages/k/), [F32](http://www.mirrorservice.org/sites/download.fedora.redhat.com/pub/fedora/linux/updates/32/Everything/x86_64/Packages/k/), [F33](http://www.mirrorservice.org/sites/download.fedora.redhat.com/pub/fedora/linux/releases/test/33_Beta/Everything/x86_64/os/Packages/k/) | [RedHat bugzilla](https://bugzilla.redhat.com/show_bug.cgi?id=1590425) <br> [Fedora status](https://fedoraproject.org/PackageReviewStatus/NEW.html) <br> [Fedora copr](https://copr.fedorainfracloud.org/coprs/jcvenegas/kata/) |
 | RHEL       | :heavy_check_mark: (complete) **?** |  [fatherlinux], [mrguitar]  | Presumably complete? | |
 | openSUSE   | :heavy_check_mark: (complete) | [rhafer], [flavio]          | Experimental packages available in Tumbleweed | [openSUSE package](https://software.opensuse.org/package/katacontainers) |
